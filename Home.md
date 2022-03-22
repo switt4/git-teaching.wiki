@@ -4,5 +4,5 @@ The following lessons can be run either using the binder link on the README or l
 
 #### [Lesson 1: Creating a local git repository and making your first commit](https://github.com/switt4/git-teaching/wiki/Lesson-1:-Creating-a-local-git-repository-and-making-a-first-commit)
 
-#### [Lesson 2: Understanding the Git three-stage system](https://github.com/switt4/git-teaching/wiki/Lesson-2:-Understanding-the-Git-three-stage-system)
+#### [Lesson 2: Understanding the git three-stage system](https://github.com/switt4/git-teaching/wiki/Lesson-2:-Understanding-the-git-three-stage-system)
 
