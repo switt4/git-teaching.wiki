@@ -6,3 +6,5 @@ The following lessons can be run either using the binder link on the README or l
 
 #### [Lesson 2: Understanding the git three-stage system](https://github.com/switt4/git-teaching/wiki/Lesson-2:-Understanding-the-git-three-stage-system)
 
+#### [Lesson 3: Dealing with branches](https://github.com/switt4/git-teaching/wiki/Lesson-3:-Dealing-with-branches)
+
