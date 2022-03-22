@@ -8,3 +8,6 @@ The following lessons can be run either using the binder link on the README or l
 
 #### [Lesson 3: Dealing with branches](https://github.com/switt4/git-teaching/wiki/Lesson-3:-Dealing-with-branches)
 
+#### [Lesson 4: Merge conflicts](https://github.com/switt4/git-teaching/wiki/Lesson-4:-Merge-conflicts)
+
+#### [Lesson 5: Working with remote repositories](https://github.com/switt4/git-teaching/wiki/Lesson-5:-Working-with-remote-repositories)
