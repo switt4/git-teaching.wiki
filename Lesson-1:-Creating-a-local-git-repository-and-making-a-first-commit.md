@@ -1,4 +1,3 @@
-#### Lesson 1: Creating a local git repository and making a first commit
 1. Create a new directory: ```mkdir my-first-repository```
 2. Change directories to your newly created directory: ```cd my-first-repository```
 3. Convert your new directory into a local git repository: ```git init```
