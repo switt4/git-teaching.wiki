@@ -1,6 +1,8 @@
 # Welcome to the git-teaching wiki!
 
-The following steps can be run either using the binder link on the README or locally if you have a working installation of Git.
+The following lessons can be run either using the binder link on the README or locally if you have a working installation of Git.
 
-## Lesson 1: Creating a local git repository and making your first commit
+#### [Lesson 1: Creating a local git repository and making your first commit](https://github.com/switt4/git-teaching/wiki/Lesson-1:-Creating-a-local-git-repository-and-making-a-first-commit)
+
+#### [Lesson 2: Understanding the Git three-stage system](https://github.com/switt4/git-teaching/wiki/Lesson-2:-Understanding-the-Git-three-stage-system)
 
