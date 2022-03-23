@@ -8,7 +8,7 @@ Switched to branch 'new-branch'
 ```
 
 3. Edit the README.md file to add "Hej varlden."
-4. Examine the differences between the README.md file in the main branch and new branch: ```git diff```
+4. Examine the differences between the README.md file in the working area and repository: ```git diff```
 
 ```
 jovyan@jupyter:~/my-first-repository$ git diff
