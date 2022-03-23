@@ -39,6 +39,18 @@ jovyan@jupyter:~/my-first-repository$ git commit -m "Edit README.md with Hallo W
 jovyan@jupyter:~/my-first-repository$ cat README.md
 Hallo Welt.
 ```
+12. Check the differences between the new branch and the main branch: ```git diff newer-branch```
+
+```
+jovyan@jupyter:~/my-first-repository$ git diff newer-branch
+diff --git a/README.md b/README.md
+index 1457ec8..37f280b 100644
+--- a/README.md
++++ b/README.md
+@@ -1 +1 @@
+-Hallo Welt.
++Hola mundo.
+```
 
 12. Merge new branch into main branch: ```git merge newer-branch```
 - Git should give a merge conflict error, as the same line in the README.md file is different in the new branch versus the main branch.
